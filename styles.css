@@ -1,0 +1,348 @@
+body {
+    background-color: #f6f6f3;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 0 10px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border: 3px solid darkred;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-button:hover {
+    background-color: darkred;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+div[role="navigation"] {
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+}
+
+h1 {
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+}
+
+header img {
+    display: block;
+    margin: 20px auto;
+    width: 60%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header p {
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+h2{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+}
+h3{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+}
+h4{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+}
+h5{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 17px;
+}
+h6{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 17px;
+}
+h3{
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.intro{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.intro-image {
+    flex: 0 0 45%;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.intro-image img {
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+.Introduction {
+    flex: 1;
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 1.6;
+}
+.regles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.regles-image {
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.regles-image img {
+    width: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+.Regles {
+    width: 100%;
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+.champions{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.Champions {
+    flex: 1;
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 55%;
+}
+
+.podium-image {
+    flex: 0 0 40%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.podium-image img {
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+}
+
+.table-champions {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 50%;
+    background-color: #fff;
+    border: 3px solid red;
+}
+
+.table-champions th, .table-champions td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #999;
+}
+
+.table-champions img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+.table-palmares {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 90%;
+    background-color: #fff;
+    border: 3px solid red;
+}
+
+.table-palmares th, .table-palmares td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #999;
+}
+
+.table-palmares img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+.video-container {
+    position: relative;
+    padding-bottom: 30%; 
+    height: 0;
+    overflow: hidden;
+    max-width: 56%; 
+    margin: 30px auto;
+    border: 3px solid red;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+.h8 {
+    display: block;
+    color: black;
+    border: 3px solid red;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid red;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 5px 10px 5px 0;
+}
+
+fieldset {
+    border: 3px solid red;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+input[type="submit"] {
+    display: block;
+    width: 50%;
+    padding: 12px;
+    margin: 20px auto;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border: 3px solid darkred;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: darkred;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}

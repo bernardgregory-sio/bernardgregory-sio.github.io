@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire F1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2 class="h8">Inscription Fan de Formule 1</h2>
+<div>
+        <a href="Présentation.html" class="nav-button">Présentation</a>
+        <a href="Règles.html" class="nav-button">Règles</a>
+        <a href="Palmarès.html" class="nav-button">Palmarès</a>
+        <a href="Formulaire.html" class="nav-button">S'inscrire</a>
+    </div>
+
+<form id="formF1" onsubmit="return verifierFormulaire();">
+
+    <label>Nom :</label>
+    <input type="text" id="nom"><br>
+
+
+    <label>Prénom :</label>
+    <input type="text" id="prenom"><br>
+
+    
+    <label>Civilité :</label>
+    <input type="radio" name="civilite" value="M"> Monsieur
+    <input type="radio" name="civilite" value="F"> Madame
+    <br>
+
+    
+    <label>Nationalité :</label>
+    <select id="nationalite">
+        <option value="">Aucun</option>
+        <option value="fr">France</option>
+        <option value="it">Italie</option>
+        <option value="uk">Royaume-Uni</option>
+        <option value="es">Espagne</option>
+    </select><br>
+
+    
+    <label>Mot de passe :</label>
+    <input type="password" id="mdp"><br>
+
+    <label>Confirmation mot de passe :</label>
+    <input type="password" id="mdp2"><br>
+
+    
+    <label>Email :</label>
+    <input type="text" id="email"><br>
+
+    
+    <fieldset>
+        <legend>Centres d'intérêt (au moins 2)</legend>
+        <input type="checkbox" class="sport" value="f1"> Formule 1
+        <input type="checkbox" class="sport" value="moto"> MotoGP
+        <input type="checkbox" class="sport" value="foot"> Football
+        <input type="checkbox" class="sport" value="tennis"> Tennis<br>
+        <input type="checkbox" class="sport" value="velo"> Cyclisme
+        <input type="checkbox" class="sport" value="basket"> Basket
+    </fieldset>
+
+    <br>
+    <input type="submit" value="S'inscrire">
+
+</form>
+
+<script src="Formulaire.js"></script>
+</body>
+</html>
